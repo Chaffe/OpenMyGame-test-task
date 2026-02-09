@@ -1,0 +1,72 @@
+{
+  "products": [
+    {
+      "id": "row_001",
+      "name": "Test entity111",
+      "status": "inactive",
+      "count": 42,
+      "price": 199.98,
+      "created_at": "2024-12-01T10:30:00.000Z",
+      "updated_at": null,
+      "tags": [
+        "alpha",
+        "beta",
+        "release",
+        "release2"
+      ],
+      "metadata": {
+        "owner": "user_123",
+        "priority": 3,
+        "flags": {
+          "archived": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "row_002",
+      "name": "Test entity2",
+      "status": "draft",
+      "count": 42,
+      "price": 199.99,
+      "created_at": "2024-12-01T10:30:00Z",
+      "updated_at": null,
+      "tags": [
+        "alpha",
+        "beta",
+        "release",
+        "release2"
+      ],
+      "metadata": {
+        "owner": "user_123",
+        "priority": 3,
+        "flags": {
+          "archived": false,
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "row_003",
+      "name": "Test entity3",
+      "status": "active",
+      "count": 421111111,
+      "price": 199.99,
+      "created_at": "2024-12-01T10:30:00.000Z",
+      "updated_at": null,
+      "tags": [
+        "alpha",
+        "beta",
+        "release"
+      ],
+      "metadata": {
+        "owner": "user_123",
+        "priority": 3,
+        "flags": {
+          "archived": false,
+          "visible": true
+        }
+      }
+    }
+  ]
+}
